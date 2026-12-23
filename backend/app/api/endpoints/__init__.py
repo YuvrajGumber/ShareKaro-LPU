@@ -1,0 +1,1 @@
+# ShareKaro API Endpoints
